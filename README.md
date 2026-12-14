@@ -118,6 +118,7 @@
 | [0268-missing-number](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0292-nim-game](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
 | [0342-power-of-four](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
+| [0343-integer-break](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0343-integer-break/) | Medium |
 | [0367-valid-perfect-square](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0367-valid-perfect-square/) | Easy |
 | [0507-perfect-number](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
@@ -319,6 +320,7 @@
 | [0119-pascals-triangle-ii](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0264-ugly-number-ii](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0264-ugly-number-ii/) | Medium |
+| [0343-integer-break](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0343-integer-break/) | Medium |
 | [0509-fibonacci-number](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0837-new-21-game](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0837-new-21-game/) | Medium |
 | [0877-stone-game](https://github.com/nipunn-git/LeetCode-Solutions/tree/main/0877-stone-game/) | Medium |
